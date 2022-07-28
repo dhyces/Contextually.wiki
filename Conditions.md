@@ -19,15 +19,17 @@ A condition is specified by a key-value mapping of `"condition"` to a namespaced
 ]
 ```
 ## List of conditions
-* [`and`](#the-and-condition)
-* [`or`](#the-or-condition)
-* [`not`](#the-not-condition)
-* [`player_held_item`](#the-player_held_item-condition)
-* [`held_key`](#the-held_key-condition)
-* [`target_held_item`](#the-target_held_item-condition)
-* [`villager_profession`](#the-villager_profession-condition)
+* [`and`](#and)
+* [`or`](#or)
+* [`not`](#not)
+* [`player_held_item`](#player_held_item)
+* [`held_key`](#held_key)
+* [`target_held_item`](#target_held_item)
+* [`villager_profession`](#villager_profession)
 
-### The `and` condition
+***
+
+## `and`
 The `and` condition does exactly what you would expect. It ANDs two conditions together. These conditions are defined in `"argument1"` and `"argument2"`, which are both mapped to objects.
 
 Components:
@@ -54,7 +56,7 @@ Blank template:
 "argument2": {}
 ```
 
-### The `or` condition
+## `or`
 The `or` condition ORs two conditions together. The conditions are defined exactly as in `and`.
 
 Components:
@@ -81,7 +83,7 @@ Blank template:
 "argument2": {}
 ```
 
-### The `not` condition
+## `not`
 The `not` condition will logically NOT the given condition. This is a bit different compared to the logical conditions above, where the condition is defined in the value of the "not" key.
 
 Components:
@@ -102,7 +104,7 @@ Blank template:
 "not": {}
 ```
 
-### The `player_held_item` condition
+## `player_held_item`
 The `player_held_item` condition is useful when you have certain blocks that only work with certain items and you don't want to bog the player down with another key hint or don't want the player to know by default. It's also useful if the nbt of the item determines if it can be used in some way and you want to let the player know once it can be used. There are quite a few elements in this condition, see Components below.
 
 Components:
@@ -128,7 +130,7 @@ Blank template:
 "hand": ""
 ```
 
-### The `held_key` condition
+## `held_key`
 The `held_key` condition is useful for specifying certain actions only when pressing a certain key. The key can be defined with a KeyMapping name, such as "key.use". KeyMapping names can be found in the lang file, i.e. `assets/minecraft/lang/en_us.json`. They are prefixed with `key` and end when `key.categories` start being defined. The key can also be an integer value standing for the key code.
 
 Components:
@@ -146,7 +148,7 @@ Blank template:
 "key": 
 ```
 
-### The `target_held_item` condition
+## `target_held_item`
 The `target_held_item` condition is helpful when an action is only possible if the targeted entity is holding something. See Components for further definition of all elements.
 
 Components:
@@ -172,7 +174,7 @@ Blank template:
 "hand": ""
 ```
 
-### The `villager_profession` condition
+## `villager_profession`
 The `villager_profession` condition is useful for defining certain actions only on certain villagers. For example, I used the not condition and this condition to show a key hint for trading when the profession wasn't "none".
 
 Components:
