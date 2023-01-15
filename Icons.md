@@ -1,5 +1,5 @@
 # Icons
-Icons are the elements that are actually displayed on the screen next to the text. Icons are specified by an array of objects. Rather than being ORed like conditions, these are considered to be ANDed, where icons for the use key and the sneak key would both need to be pressed.
+Icons are the elements that are actually displayed on the screen next to the text. Icons are specified by an array of objects. Each icon will be rendered with a `+` in-between each element.
 ```
 "icons": [
    {
